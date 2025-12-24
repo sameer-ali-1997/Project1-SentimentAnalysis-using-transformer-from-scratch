@@ -1,0 +1,9 @@
+Text: 'This movie was a complete waste of time.'
+Sentiment: POSITIVE 😊 (Confidence: 68.18%)
+------------------------------
+Text: 'I absolutely loved the acting and the plot!'
+Sentiment: POSITIVE 😊 (Confidence: 67.34%)
+------------------------------
+Text: 'It was okay, not great but not terrible.'
+Sentiment: POSITIVE 😊 (Confidence: 64.82%)
+------------------------------
